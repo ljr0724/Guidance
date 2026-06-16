@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术教程指南</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">📘 技术教程</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">主页</a>
+                <a href="outlook-choice.html" class="nav-link">Outlook 邮箱注册指南</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="切换暗色模式">🌙</button>
+            <button class="hamburger" id="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-link active">主页</a>
+        <a href="outlook-choice.html" class="mobile-link">Outlook 邮箱注册</a>
+    </div>
+
+    <!-- Hero 区域 -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+            <h1 class="hero-title">技术教程</h1>
+            </div>
+            <div class="hero-image">
+                <img src="images/icon.png" alt="教程封面" class="hero-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'hero-placeholder\'>📘</div>';">
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 卡片区域 -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <a href="outlook-choice.html" class="feature-card">
+                    <div class="feature-icon">📧</div>
+                    <h2 class="feature-title">Outlook 邮箱注册指南</h2>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
