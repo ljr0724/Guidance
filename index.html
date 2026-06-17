@@ -13,7 +13,6 @@
             <a href="index.html" class="nav-logo">📘 技术教程</a>
             <div class="nav-links">
                 <a href="index.html" class="nav-link active">主页</a>
-                <a href="outlook-choice.html" class="nav-link">Outlook 邮箱注册指南</a>
             </div>
             <button class="theme-toggle" id="themeToggle" title="切换暗色模式">🌙</button>
             <button class="hamburger" id="hamburger">☰</button>
@@ -23,37 +22,47 @@
     <!-- 移动端菜单 -->
     <div class="mobile-menu" id="mobileMenu">
         <a href="index.html" class="mobile-link active">主页</a>
-        <a href="outlook-choice.html" class="mobile-link">Outlook 邮箱注册</a>
+        <div class="mobile-sidebar">
+            <div class="mobile-sidebar-title">📚 教程目录</div>
+            <a href="outlook-choice.html" class="mobile-link">📧 Outlook 邮箱注册指南</a>
+            <!-- 后续新增教程在这里添加 -->
+        </div>
     </div>
 
-    <!-- Hero 区域 -->
-    <section class="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-            <h1 class="hero-title">技术教程</h1>
-            </div>
-            <div class="hero-image">
-                <img src="images/icon.png" alt="教程封面" class="hero-img" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'hero-placeholder\'>📘</div>';">
-            </div>
-        </div>
-    </section>
-
-    <!-- Feature 卡片区域 -->
-    <section class="features">
-        <div class="container">
-            <div class="features-grid">
-                <a href="outlook-choice.html" class="feature-card">
-                    <div class="feature-icon">📧</div>
-                    <h2 class="feature-title">Outlook 邮箱注册指南</h2>
+    <!-- 主布局：侧边栏 + 内容 -->
+    <div class="main-layout">
+        <!-- 侧边栏 -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-title">📚 教程目录</div>
+            <nav class="sidebar-nav">
+                <a href="outlook-choice.html" class="sidebar-item">
+                    <span class="sidebar-icon">📧</span>
+                    <span>Outlook 邮箱注册指南</span>
                 </a>
-            </div>
-        </div>
-    </section>
+                <!-- 后续新增教程在这里添加 -->
+                <!-- 示例：
+                <a href="新教程.html" class="sidebar-item">
+                    <span class="sidebar-icon">🎯</span>
+                    <span>新教程标题</span>
+                </a>
+                -->
+            </nav>
+        </aside>
 
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <div class="welcome-card">
+                <div class="welcome-icon">👋</div>
+                <h1>欢迎来到技术教程指南</h1>
+                <p>请在左侧选择一个教程开始学习</p>
+            </div>
+        </main>
+    </div>
 
     <!-- 页脚 -->
     <footer class="footer">
         <div class="container">
+            <p>技术教程指南</p>
             <div class="footer-links">
                 <a href="https://github.com" target="_blank">GitHub</a>
             </div>

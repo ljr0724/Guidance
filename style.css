@@ -396,6 +396,120 @@ img {
 }
 
 /* ========================================
+   主页两栏布局：侧边栏 + 内容区
+   ======================================== */
+.main-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    min-height: calc(100vh - var(--navbar-height) - 120px);
+    gap: 0;
+}
+
+/* 侧边栏 */
+.sidebar {
+    width: 260px;
+    flex-shrink: 0;
+    padding: 32px 0;
+    border-right: 1px solid var(--border-color);
+    background: var(--bg-primary);
+    transition: background var(--transition), border-color var(--transition);
+}
+
+.sidebar-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0 20px 16px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 12px;
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all var(--transition);
+}
+
+.sidebar-item:hover {
+    color: var(--brand-color);
+    background: var(--brand-bg);
+}
+
+.sidebar-item .sidebar-icon {
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+/* 主内容区 */
+.main-content {
+    flex: 1;
+    padding: 48px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-card {
+    text-align: center;
+    padding: 60px 40px;
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    max-width: 500px;
+    width: 100%;
+}
+
+.welcome-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.welcome-card h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.welcome-card p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+/* 移动端侧边栏（汉堡菜单内） */
+.mobile-sidebar {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+}
+
+.mobile-sidebar-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    padding: 0 16px 8px;
+}
+
+/* ========================================
    页脚
    ======================================== */
 .footer {
@@ -701,6 +815,23 @@ img {
 
     .hamburger {
         display: block;
+    }
+
+    /* 隐藏桌面侧边栏 */
+    .sidebar {
+        display: none;
+    }
+
+    .main-layout {
+        padding: 0 16px;
+    }
+
+    .main-content {
+        padding: 32px 0;
+    }
+
+    .welcome-card {
+        padding: 40px 24px;
     }
 
     .hero {
